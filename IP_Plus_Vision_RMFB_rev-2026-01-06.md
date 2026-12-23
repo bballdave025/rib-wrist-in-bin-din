@@ -88,7 +88,7 @@ For **project-vision purposes**, RMFB uses the following **A–H taxonomy** to m
 
 ### Figure 1 — Canonical reuse (Class A)
 
-![Canonical reuse: manuscript fragment reused as binding material, rotated and cut to size, clearly showing inverted text serving as a pastedown or flyleaf.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/BnF_-_Ms-Lat-17385_00003_mbr_fmr_scg.jpg)
+![Canonical reuse: manuscript fragment reused as binding material, rotated and cut to size, clearly showing inverted text serving as a pastedown or flyleaf.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/BnF_-_Ms-Lat-17385_00003_mbr_fmr_scg.png)
 
 **Alt text (29 words):**  
 A manuscript fragment with legible medieval text is visibly cut, inverted, and reused as a pastedown or flyleaf inside a later binding, clearly demonstrating intentional material reuse.
@@ -97,7 +97,7 @@ A manuscript fragment with legible medieval text is visibly cut, inverted, and r
 
 ### Figure 2 — Low-footprint reuse with zoom (Class B)
 
-![Low-footprint reuse visible only at full resolution, with faint but separable letterforms embedded in binding material.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/FamilySearch_-_DGS004534287_00361.jpg)
+![Low-footprint reuse visible only at full resolution, with faint but separable letterforms embedded in binding material.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/FamilySearch_-_DGS004534287_00361.png)
 
 **Alt text (33 words):**  
 Faint, partial writing appears along a binding surface with a very small pixel footprint; individual letterforms are separable at full resolution but would be lost under typical downsampling.
@@ -168,7 +168,7 @@ RMFB avoids “scrape-first” behavior and respects institutional constraints b
 
 ### Appendix A — Ambiguous marks (Class D)
 
-![Ambiguous marks requiring expert interpretation.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/France-BibMunMetz_-_Ms-12324_00246_fko_nbr.jpg)
+![Ambiguous marks requiring expert interpretation.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/France-BibMunMetz_-_Ms-12324_00246_fko_nbr.png)
 
 **Alt text (34 words):**  
 Dark, structured marks appear near decorative elements; some resemble cursive strokes while others may be shadow or wear, illustrating ambiguity that cannot be resolved confidently without expert review.
@@ -177,7 +177,7 @@ Dark, structured marks appear near decorative elements; some resemble cursive st
 
 ### Appendix B — Peripheral reuse context (Class E)
 
-![Peripheral objects captured during digitization.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/FamilySearch_-_DGS004482113_00577.jpg)
+![Peripheral objects captured during digitization.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/FamilySearch_-_DGS004482113_00577.png)
 
 **Alt text (30 words):**  
 Stacks of books and other objects appear at the edge of a digitized image, revealing reused or annotated materials outside the focal document and motivating whole-image reasoning.
@@ -186,7 +186,7 @@ Stacks of books and other objects appear at the edge of a digitized image, revea
 
 ### Appendix C — Non-reuse collaborator bait (Class F)
 
-![Information-rich non-reuse artifact.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/GentUnivBib_-_BHSL-HS-0076_00012_mmx_nbr.jpg)
+![Information-rich non-reuse artifact.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/GentUnivBib_-_BHSL-HS-0076_00012_mmx_nbr.png)
 
 **Alt text (27 words):**  
 A non-reused manuscript feature with rich material detail, valuable for scholarly interpretation and collaboration despite not representing reuse.
@@ -195,7 +195,7 @@ A non-reused manuscript feature with rich material detail, valuable for scholarl
 
 ### Appendix D — Structural intervention (Class G)
 
-![Parchment stitching repair.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/FamilySearch_-_DGS008268002_00562_mmx_nbr.jpg)
+![Parchment stitching repair.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/FamilySearch_-_DGS008268002_00562_mmx_nbr.png)
 
 **Alt text (32 words):**  
 Stitching repairs close parchment damage using thread that is partially preserved or lost, producing linear patterns that can mimic writing but represent structural intervention.
@@ -204,7 +204,7 @@ Stitching repairs close parchment damage using thread that is partially preserve
 
 ### Appendix E — Motivating exemplar (Class H)
 
-![Culturally significant reused text motivating RMFB.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/FamilySearch_-_DGS008225062_00218.jpg)
+![Culturally significant reused text motivating RMFB.](https://raw.githubusercontent.com/bballdave025/rib-wrist-in-bin-din/refs/heads/main/img/project_vision/FamilySearch_-_DGS008225062_00218.png)
 
 **Alt text (31 words):**  
 A reused manuscript fragment of high cultural and historical significance, legible at full resolution, whose vulnerability and recoverability exemplify why systematic discovery is necessary.
